@@ -6,4 +6,6 @@
 
 - Add/incorporate defense
 
-- Fix attack roll function
+- Add 'help' information for commands
+
+- ~~Fix attack roll function~~
