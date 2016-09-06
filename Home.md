@@ -9,3 +9,5 @@
 - Add 'help' information for commands
 
 - ~~Fix attack roll function~~
+
+- Clean up Character class
