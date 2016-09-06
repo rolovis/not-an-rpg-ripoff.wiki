@@ -11,3 +11,5 @@
 - ~~Fix attack roll function~~
 
 - Clean up Character class
+
+- Add ability modifier to skill check
